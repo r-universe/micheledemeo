@@ -1,7 +1,7 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/micheledemeo/micheledemeo.r-universe.dev
 	branch = HEAD
 [submodule "bethel"]
 	path = bethel
-	url = https://github.com/cran/bethel
+	url = https://codeberg.org/micheledemeo/bethel
